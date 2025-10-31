@@ -1,0 +1,16 @@
+This archive is prepared to upload to GitHub as a repository.
+Notes:
+- 'node_modules' and other large build caches have been excluded to keep the repo small.
+- To build the APK on GitHub Actions, ensure the .github/workflows/build-android.yml file is present (it is included).
+- After uploading to GitHub, follow the Actions tab to download the generated APK artifact.
+
+Commands to push locally (example):
+  git init
+  git add .
+  git commit -m "initial commit"
+  git branch -M main
+  git remote add origin https://github.com/YOURUSER/YOURREPO.git
+  git push -u origin main
+
+If you want me to prepare the exact commit message or change anything before you upload, tell me.
+

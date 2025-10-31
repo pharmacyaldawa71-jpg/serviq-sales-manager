@@ -1,0 +1,7 @@
+{
+  "name": "SERVIQ Sales Manager",
+  "description": "تطبيق لإدارة المبيعات والطلبات لفريق يعمل في مجال مستحضرات التجميل، مع روبوت ذكاء اصطناعي للمساعدة.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
